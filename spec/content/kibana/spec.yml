@@ -86,13 +86,13 @@ spec:
         required: false
         additionalContents: false
         contents:
-          - description: One version of the connector definition, named after its MAJOR.MINOR version
+          - description: One version of the connector definition, named after its MAJOR.MINOR.PATCH version
             type: file
             contentMediaType: "application/x-yaml"
-            pattern: '^[1-9]\d*\.(0|[1-9]\d*)\.yaml$'
+            pattern: '^[1-9]\d*\.(0|[1-9]\d*)\.(0|[1-9]\d*)\.yaml$'
             required: false
             $ref: "./connector.spec.yml"
-          - description: The icon of the connector. Definitions pin its content hash, so it must not change once published.
+          - description: The icon of the connector. Kibana hashes it when it reads the connector, and the package signature covers it, so definitions do not pin it.
             type: file
             name: icon.svg
             required: false

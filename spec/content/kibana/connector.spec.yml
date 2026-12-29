@@ -20,11 +20,12 @@ spec:
         - .abuseipdb
     version:
       description: >
-        Version of this connector definition, as MAJOR.MINOR. Must match the file name. Saved
-        connectors are pinned to it, so a published version must never change.
-      type: [string, number]
+        Version of this connector definition, as MAJOR.MINOR.PATCH. Must match the file name.
+        Saved connectors are pinned to its MAJOR.MINOR, so a published version must never change.
+      type: string
+      pattern: '^[1-9]\d*\.(0|[1-9]\d*)\.(0|[1-9]\d*)$'
       examples:
-        - "1.0"
+        - "1.0.0"
   required:
     - schemaVersion
     - id
