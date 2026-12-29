@@ -8,10 +8,10 @@ spec:
     schemaVersion:
       description: >
         Version of the Kibana declarative connector definition format. Not related to the package
-        format_version or to the connector version. Kibana supports only 1.
+        format_version or to the connector version. Kibana checks which versions it supports when it
+        loads the definition.
       type: integer
-      enum:
-        - 1
+      minimum: 1
     id:
       description: The connector id, with its leading dot.
       type: string
